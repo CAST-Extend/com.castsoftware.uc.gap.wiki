@@ -160,7 +160,7 @@ From the “Action Plan” form is possible to see the list of violations contai
 ## 3.2 The Command Line Interface
 The CLI is launched from GAP-CLI.exe file. It has a configuration file called GAP-CLI.exe.config.
 
-![](https://github.com/CAST-Extend/com.castsoftware.uc.gap/blob/master/cli.png)
+![](https://github.com/CAST-Extend/com.castsoftware.uc.gap/blob/master/cli2.png)
 
 The parameters are the same shown in the GUI, an example of command line is:
 
