@@ -384,6 +384,11 @@ The Log file produced by the CLI shows firstly all the values for the parameters
         10/3/2017 10:44:33 AM BestFit AP found
         10/3/2017 10:44:33 AM AP Saved to file: AP.csv
 
+## 3.3 Known Limitations
+
+* Only CSS is supported ad CAST DBMS.
+* For applications splitted in multiple modules, the GAP calculates the KPIs always with the consolidation mode "Full Application" even if the settings in the assessment model in CMS are different.
+* The estimation of KPIs made by the GAP does not take account of the impact of AP to Quality Distribution metrics.
 
 # 4. References
 
