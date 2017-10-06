@@ -99,12 +99,18 @@ At the moment only two types of constraint are allowed:
 	**Max Effort (hours)**: maximum effort specified in hours for the AP.
 
 * **Target Fitness**: objective of the optimization, it specifies the fitness function that evaluates the candidate solutions of the Genetic Algorithm. The allowed values are (each of them maximizes the impact of the action plan on the corresponding business factor):
-	**TQI
-	**Security
-	**Robustness
-	**Efficiency
-	**Changeability
-	**Transferability
+	**TQI**.
+
+	**Security**.
+
+	**Robustness**.
+
+	**Efficiency**.
+
+	**Changeability**.
+
+	**Transferability**.
+
 
 The GA optimization method requires some additional settings:
 
