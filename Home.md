@@ -93,16 +93,16 @@ The main parameters are:
 * **Snapshot**: name of the snapshot of the application for which you need to generate the Action Plan.
 * **Constraint**: kind of constraint that will be applied to the Action Plan.
 At the moment only two types of constraint are allowed:
-	**Max Violations (amount)**: maximum number of violations that can be inserted in the AP.
-	**Max Effort (hours)**: maximum effort specified in hours for the AP.
+	* **Max Violations (amount)**: maximum number of violations that can be inserted in the AP.
+	* **Max Effort (hours)**: maximum effort specified in hours for the AP.
 
 * **Target Fitness**: objective of the optimization, it specifies the fitness function that evaluates the candidate solutions of the Genetic Algorithm. The allowed values are (each of them maximizes the impact of the action plan on the corresponding business factor):
-	* **TQI**.
-	* **Security**.
-	* **Robustness**.
-	* **Efficiency**.
-	* **Changeability**.
-	* **Transferability**.
+	* **TQI**
+	* **Security**
+	* **Robustness**
+	* **Efficiency**
+	* **Changeability**
+	* **Transferability**
 
 
 The GA optimization method requires some additional settings:
@@ -122,7 +122,7 @@ From this panel, you can see the total number of applied rules to the applicatio
 
 Below the number of violations that will be inserted in the AP Scope: these are the genes on which the individuals in the population will be built.
 
-Below, there is on the left the tree view of the modules of the application, on the right the tree view of the Quality Model of the application: Business Criteria -> Technical Criteria -> Quality Rules. Below, for each rule, the list of violations. It is possible to exclude from the AP scope a single violation, all the violations for a specific rule or technical criteria, all the violations for one or more modules.
+Below, there is on the left the tree view of the modules of the application, on the right the tree view of the Quality Model of the application: **Business Criteria -> Technical Criteria -> Quality Rules**. Below, for each rule, the list of violations. It is possible to exclude from the AP scope a single violation, all the violations for a specific rule or technical criteria, all the violations for one or more modules.
 It is also possible save these exclusions and reload them from file (xml).
 
 This is useful for excluding from the AP violations that are not considered significant or pertinent to the criterion chosen, or because they are considered as false positives.
